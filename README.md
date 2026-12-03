@@ -2,11 +2,11 @@
 
 <h1>沐知程序设计</h1>
 
-<p><strong>计算机毕业设计成品 ｜ 88 套可运行项目 ｜ 真实数据 · 完整文档 · 演示视频</strong></p>
+<p><strong>计算机毕业设计成品 ｜ 89 套可运行项目 ｜ 真实数据 · 完整文档 · 演示视频</strong></p>
 
 <p>
-<img alt="projects" src="https://img.shields.io/badge/projects-88-1f6feb" />
-<img alt="python" src="https://img.shields.io/badge/Python-85-3776AB" />
+<img alt="projects" src="https://img.shields.io/badge/projects-89-1f6feb" />
+<img alt="python" src="https://img.shields.io/badge/Python-86-3776AB" />
 <img alt="django" src="https://img.shields.io/badge/Django-74-092E20" />
 <img alt="updated" src="https://img.shields.io/badge/updated-2026.12-2ea44f" />
 </p>
@@ -21,6 +21,7 @@
 
 | 成品 | 技术栈 | 视频 | 入口 |
 | --- | --- | --- | --- |
+| [110 基于Flask的食品标签分析与审核系统](https://github.com/froginwe11/food-label-audit_share) | Python · Flask | [视频](https://www.bilibili.com/video/BV1SNk6zJEvD/) | [成品页](https://bishe.suilang.net/products/food-label-audit) · [获取](https://mbd.pub/o/bread/YZaWm5puaA==) |
 | [109 基于Django的火箭发射与回收分析系统](https://github.com/froginwe11/launch-recovery_share) | Python · Django | [视频](https://www.bilibili.com/video/BV1cu1rz7EM5/) | [成品页](https://bishe.suilang.net/products/launch-recovery) · [获取](https://mbd.pub/o/bread/YZaWm5dwZg==) |
 | [108 基于Django的在线课程学习平台](https://github.com/froginwe11/course-platform_share) | Python · Django | [视频](https://www.bilibili.com/video/BV1DV1YzrE2A/) | [成品页](https://bishe.suilang.net/products/course-platform) · [获取](https://mbd.pub/o/bread/YZaWmp9vZA==) |
 | [107 基于FastAPI的公交到站预测与运营调度管理系统](https://github.com/froginwe11/bus-dispatch_share) | Python · FastAPI | [视频](https://www.bilibili.com/video/BV1XN1hzuE9e/) | [成品页](https://bishe.suilang.net/products/bus-dispatch) · [获取](https://mbd.pub/o/bread/YZaWmp5uZg==) |
@@ -28,7 +29,6 @@
 | [105 基于Flask的智能配餐与食材库存管理系统](https://github.com/froginwe11/meal-plan-pantry_share) | Python · Flask | [视频](https://www.bilibili.com/video/BV1uK1SzHE44/) | [成品页](https://bishe.suilang.net/products/meal-plan-pantry) · [获取](https://mbd.pub/o/bread/YZaWmptpZw==) |
 | [104 基于Django的音乐歌单个性化推荐系统](https://github.com/froginwe11/music-recommender_share) | Python · Django | [视频](https://www.bilibili.com/video/BV1BN15zNEJg/) | [成品页](https://bishe.suilang.net/products/music-recommender) · [获取](https://mbd.pub/o/bread/YZaWmplpbA==) |
 | [103 基于Django的博物馆藏品数字化管理与展陈系统](https://github.com/froginwe11/museum-collection_share) | Python · Django | [视频](https://www.bilibili.com/video/BV1vK1GzdEDS/) | [成品页](https://bishe.suilang.net/products/museum-collection) · [获取](https://mbd.pub/o/bread/YZaWmphyag==) |
-| [102 基于Django的共享单车调度管理系统](https://github.com/froginwe11/bike-dispatch_share) | Python · Django | [视频](https://www.bilibili.com/video/BV1vN1gzUEcL/) | [成品页](https://bishe.suilang.net/products/bike-dispatch) · [获取](https://mbd.pub/o/bread/YZaWmphtag==) |
 
 > 展示仓库只公开项目说明、技术架构、实验结论与运行截图；完整源码与全套文档通过上表的「获取」或成品页取得。
 
@@ -40,7 +40,7 @@
 - 运行截图与 B 站演示视频
 - 论文里的数字都能追溯到原始数据；数据口径与演示数据的生成方式在文档中如实标注
 
-## 全部 88 套成品
+## 全部 89 套成品
 
 <details>
 <summary>展开查看全部成品（按编号）</summary>
@@ -135,12 +135,13 @@
 | 107 | 基于FastAPI的公交到站预测与运营调度管理系统 | Python · FastAPI · Jinja2 | [仓库](https://github.com/froginwe11/bus-dispatch_share) | [成品页](https://bishe.suilang.net/products/bus-dispatch) |
 | 108 | 基于Django的在线课程学习平台 | Python · Django · SQLite | [仓库](https://github.com/froginwe11/course-platform_share) | [成品页](https://bishe.suilang.net/products/course-platform) |
 | 109 | 基于Django的火箭发射与回收分析系统 | Python · Django · SQLite | [仓库](https://github.com/froginwe11/launch-recovery_share) | [成品页](https://bishe.suilang.net/products/launch-recovery) |
+| 110 | 基于Flask的食品标签分析与审核系统 | Python · Flask · SQLite | [仓库](https://github.com/froginwe11/food-label-audit_share) | [成品页](https://bishe.suilang.net/products/food-label-audit) |
 
 </details>
 
 ## 技术栈覆盖
 
-Python · Django · SQLite · ECharts · MySQL · NumPy · PyTorch · jieba · Flask · scikit-learn · Plotly.js · openpyxl · pandas · Jinja2 · Pillow · Scrapy · RAG · Spring Data JPA · SnowNLP · BM25
+Python · Django · SQLite · ECharts · MySQL · NumPy · PyTorch · jieba · Flask · scikit-learn · Plotly.js · openpyxl · Jinja2 · pandas · Pillow · Scrapy · Chart.js · RAG · Spring Data JPA · SnowNLP
 
 ## 获取与咨询
 
@@ -161,7 +162,7 @@ Python · Django · SQLite · ECharts · MySQL · NumPy · PyTorch · jieba · F
 
 ## 更新
 
-- 2026-12-02：重写主页，同步 88 套成品的成品页与自助获取入口；106 个展示仓库已上线，其余陆续更新
+- 2026-12-03：重写主页，同步 89 套成品的成品页与自助获取入口；107 个展示仓库已上线，其余陆续更新
 - 新增成品后，主页与展示仓库会同步更新
 
 ---
